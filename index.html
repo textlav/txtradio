@@ -2,96 +2,136 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TXT RADIO</title>
-<meta name="description" content="Radio online 24 Hs. Buenos Aires / Viedma.">
-
+<meta name="description" content="Radio online 24 horas, electrónica y descubrimiento musical. Buenos Aires / Viedma.">
+<meta property="og:title" content="TXT RADIO">
+<meta property="og:description" content="Una señal sin algoritmos. Buenos Aires / Viedma.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#000000}
-a{color:inherit;text-decoration:none}a:hover{color:#00FF09}
-.hero{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.82)),url(fondo.jpg) center/cover no-repeat}
-button{font-family:inherit}
-</style>
-
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/player.css">
 </head>
 <body>
 
-<div style="background:#000000;color:#ffffff;font-family:'Space Grotesk',Helvetica,Arial,sans-serif;width:100%;max-width:1360px;margin:0 auto;box-sizing:border-box">
-
-<div class="hero">
-<header style="display:flex;align-items:center;justify-content:space-between;padding:24px 48px;flex-wrap:wrap;gap:16px">
-<a href="#" style="font-family:'Space Mono',monospace;font-weight:700;font-size:28px;letter-spacing:2px;color:#00FF09">txt</a>
-<nav style="display:flex;gap:32px;font-size:15px;text-transform:uppercase;letter-spacing:1.5px;flex-wrap:wrap">
-<a href="#radio">Radio</a><a href="#programacion">Programación</a><a href="#explorar">Explorar</a><a href="#videos">Videos</a><a href="#about">Sobre txt</a>
+<header>
+<div class="wrap">
+<a class="logo" href="#radio" aria-label="TXT RADIO, inicio">TXT<span>_</span></a>
+<nav aria-label="Principal">
+<a href="#radio">Radio</a><a href="#latest">Latest</a><a href="#explore">Explore</a><a href="#events">Events</a><a href="#videos">Videos</a><a href="#about">About</a>
 </nav>
-<a href="#apoyar" style="font-family:'Space Mono',monospace;font-size:14px;border:1px solid #00FF09;color:#00FF09;padding:10px 18px;min-height:44px;box-sizing:border-box;display:flex;align-items:center">Apoyar TXT</a>
+<a class="apoyo" href="#apoyar">Apoyar TXT</a>
+</div>
 </header>
 
-<section id="radio" style="display:flex;gap:48px;padding:72px 48px 80px;min-height:720px;box-sizing:border-box;flex-wrap:wrap;align-items:stretch">
-<div style="flex:1 1 480px;display:flex;flex-direction:column;justify-content:space-between;gap:40px">
-<div style="font-family:'Space Mono',monospace;font-size:14px;color:#00FF09;letter-spacing:2px">P100 &nbsp; BUENOS AIRES / VIEDMA</div>
-<h1 style="margin:0;font-family:'Space Mono',monospace;font-weight:700;font-size:200px;line-height:0.9;letter-spacing:-6px">TXT<span style="color:#00FF09">_</span></h1>
-<p style="margin:0;font-size:22px;line-height:1.4;max-width:520px;color:#ffffff">Radio online 24 horas.</p>
+<main>
+<div class="hero" id="radio">
+<div class="tele" aria-hidden="true"><span>P100 TXT RADIO</span><span>Buenos Aires / Viedma</span><span id="reloj">--:--</span></div>
+<div class="wrap">
+<p class="estado"><span class="punto"></span><span>En vivo ahora</span></p>
+<h1 id="h-show">Señal continua</h1>
+<p class="sub" id="h-desc">Radio online 24 horas. Electrónica y descubrimiento musical, sin algoritmos.</p>
+<div class="track" aria-live="polite">
+<b id="track-titulo">Tracklist en vivo</b>
+<span id="track-detalle">Pendiente de conectar con el servidor de streaming.</span>
 </div>
-<div style="flex:1 1 420px;padding:32px;display:flex;flex-direction:column;gap:28px;box-sizing:border-box;background:#000DFF">
-<div style="display:flex;align-items:center;gap:10px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:2px"><span style="width:10px;height:10px;border-radius:50%;background:#ffffff;display:block"></span>EN VIVO AHORA</div>
-<div style="display:flex;flex-direction:column;gap:8px">
-<div style="font-size:40px;font-weight:700;line-height:1.1">Internet Archive</div>
-<div style="font-size:18px;color:#dfe1ff">ZZZZZZZ</div>
+<ol id="historial" class="historial" aria-label="Últimas pistas"></ol>
 </div>
-<div style="display:flex;align-items:center;gap:20px">
-<button aria-label="Reproducir" style="width:72px;height:72px;border-radius:50%;border:0;background:#00FF09;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#000DFF"/></svg></button>
-<div style="flex:1;height:2px;background:rgba(255,255,255,.35);position:relative"><div style="position:absolute;left:0;top:0;height:2px;width:38%;background:#00FF09"></div></div>
-<div style="font-family:'Space Mono',monospace;font-size:13px;color:#dfe1ff">LIVE</div>
-</div>
-<div style="border-top:1px solid rgba(255,255,255,.3);padding-top:20px;display:flex;flex-direction:column;gap:6px">
-<div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:2px;color:#dfe1ff">A CONTINUACIÓN</div>
-<div style="font-size:20px">FLOPY DISK <span style="color:#dfe1ff;font-family:'Space Mono',monospace;font-size:14px">— 20:00</span></div>
-</div>
-</div>
-</section>
 </div>
 
-<section id="programacion" style="padding:56px 48px;border-top:1px solid rgba(255,255,255,.3)">
-<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:28px;flex-wrap:wrap;gap:12px">
-<h2 style="margin:0;font-family:'Space Mono',monospace;font-size:14px;letter-spacing:3px;font-weight:400;color:#00FF09">PROGRAMACIÓN DE HOY</h2>
-<a href="#programacion" style="font-size:14px;color:#dfe1ff">Ver semana completa</a>
+<section id="latest"><div class="wrap">
+<h2>Latest</h2>
+<div id="latest-list" class="lista"></div>
+</div></section>
+
+<section id="explore"><div class="wrap">
+<h2>Explore</h2>
+<div class="grid">
+<a class="card" href="#explore"><div class="arte a1">Floppy Disc</div><p>Techno y house. Sets en vivo.</p></a>
+<a class="card" href="#explore"><div class="arte a2">Selección TXT</div><p>Curaduría del equipo.</p></a>
+<a class="card" href="#explore"><div class="arte a3">Archivos Perdidos</div><p>Domingos a las 22 hs. Grabaciones raras y sesiones inéditas.</p></a>
+<a class="card" href="#potze"><div class="arte a4">Potze</div><p>Sello.</p></a>
 </div>
-<div style="display:flex;flex-direction:column">
-<div style="display:flex;gap:32px;padding:22px 0;border-top:1px solid rgba(255,255,255,.3);align-items:baseline;flex-wrap:wrap"><span style="font-family:'Space Mono',monospace;color:#dfe1ff;width:90px">18:00</span><span style="font-size:26px;flex:1 1 300px">Selección TXT</span><span style="color:#dfe1ff;font-size:15px">Curaduría x 0800</span></div>
-<div style="display:flex;gap:32px;padding:22px 0;border-top:1px solid rgba(255,255,255,.3);align-items:baseline;flex-wrap:wrap"><span style="font-family:'Space Mono',monospace;color:#dfe1ff;width:90px">20:00</span><span style="font-size:26px;flex:1 1 300px">Flopy Disk</span><span style="color:#dfe1ff;font-size:15px">En vivo</span></div>
-<div style="display:flex;gap:32px;padding:22px 0;border-top:1px solid rgba(255,255,255,.3);align-items:baseline;flex-wrap:wrap"><span style="font-family:'Space Mono',monospace;color:#dfe1ff;width:90px">22:00</span><span style="font-size:26px;flex:1 1 300px">Archivos Perdidos</span><span style="color:#dfe1ff;font-size:15px">Domingos · grabaciones raras y sesiones inéditas</span></div>
-<div style="display:flex;gap:32px;padding:22px 0;border-top:1px solid rgba(255,255,255,.3);border-bottom:1px solid rgba(255,255,255,.3);align-items:baseline;flex-wrap:wrap"><span style="font-family:'Space Mono',monospace;color:#dfe1ff;width:90px">00:00</span><span style="font-size:26px;flex:1 1 300px">Señal continua</span><span style="color:#dfe1ff;font-size:15px">Programación automática</span></div>
+<h2 class="h2-chico">Programación de hoy</h2>
+<div id="grilla"></div>
+</div></section>
+
+<section id="events"><div class="wrap">
+<h2>Events</h2>
+<div id="events-list" class="lista"></div>
+</div></section>
+
+<section id="videos"><div class="wrap">
+<h2>Videos</h2>
+<p class="vacio">Sets y sesiones en nuestro canal de YouTube.</p>
+<p><a class="btn" href="https://www.youtube.com/@txtradio" rel="noopener">Ver canal de YouTube</a></p>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>Una señal sin algoritmos.</h2>
+<p>TXT es una radio online hecha por amantes de la música para amantes de la música. Un solo canal, las 24 horas, con la electrónica como eje.</p>
+<p>Elegimos lo que suena con oído humano: selecciones curadas, sesiones de invitados y archivo. Con base en Buenos Aires y Viedma.</p>
+<p>El nombre viene de Teletext, la pantalla de texto que mostraba el mundo en páginas numeradas. Seguimos esa idea: poca interfaz, mucha información.</p>
+</div></section>
+
+<section id="potze"><div class="wrap">
+<h2>Potze</h2>
+<p class="vacio">Sello vinculado a TXT.</p>
+<p><a class="btn" href="https://www.instagram.com/p_o_t_z_e" rel="noopener">@p_o_t_z_e</a></p>
+</div></section>
+
+<section id="apoyar"><div class="wrap dos">
+<div>
+<h2>Apoyar TXT</h2>
+<p class="vacio">Radio independiente sostenida por quienes la escuchan. Tu aporte paga el servidor, los derechos y el trabajo del equipo.</p>
+<p><a class="btn" href="#apoyar" id="link-cafecito">Apoyar en Cafecito</a></p>
 </div>
-</section>
-
-<section id="explorar" style="padding:56px 48px;border-top:1px solid rgba(255,255,255,.3)">
-<h2 style="margin:0 0 28px;font-family:'Space Mono',monospace;font-size:14px;letter-spacing:3px;font-weight:400;color:#00FF09">EXPLORAR</h2>
-<div style="display:flex;gap:24px;flex-wrap:wrap">
-<a href="#explorar" style="flex:1 1 280px;display:flex;flex-direction:column;gap:14px"><div style="width:100%;aspect-ratio:1/1;background:#000DFF;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#dfe1ff;font-family:'Space Mono',monospace;font-size:13px">Arte de programa</div><div style="font-size:20px">Floppy Disc</div><div style="font-size:14px;color:#dfe1ff">Techno · House</div></a>
-<a href="#explorar" style="flex:1 1 280px;display:flex;flex-direction:column;gap:14px"><div style="width:100%;aspect-ratio:1/1;background:#000DFF;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#dfe1ff;font-family:'Space Mono',monospace;font-size:13px">Arte de programa</div><div style="font-size:20px">Internet Archive</div><div style="font-size:14px;color:#dfe1ff">Ambient · Experimental</div></a>
-<a href="#explorar" style="flex:1 1 280px;display:flex;flex-direction:column;gap:14px"><div style="width:100%;aspect-ratio:1/1;background:#000DFF;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#dfe1ff;font-family:'Space Mono',monospace;font-size:13px">Arte de programa</div><div style="font-size:20px">Archivos Perdidos</div><div style="font-size:14px;color:#dfe1ff">Synthwave argentino · Sesiones</div></a>
-<a href="#explorar" style="flex:1 1 280px;display:flex;flex-direction:column;gap:14px"><div style="width:100%;aspect-ratio:1/1;background:#000DFF;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#dfe1ff;font-family:'Space Mono',monospace;font-size:13px">Arte de programa</div><div style="font-size:20px">POTZE</div><div style="font-size:14px;color:#dfe1ff">Potze</div></a>
+<div>
+<h2 class="h2-chico">Newsletter</h2>
+<form data-form="newsletter">
+<label for="nl-mail">Tu email</label>
+<input id="nl-mail" name="email" type="email" required autocomplete="email">
+<button class="btn" type="submit">Suscribirme</button>
+<p class="aviso" role="status"></p>
+</form>
 </div>
-</section>
+</div></section>
 
-<section id="about" style="padding:80px 48px;background:#000DFF">
-<h2 style="margin:0;font-size:56px;line-height:1.1;max-width:1000px;font-weight:700">Txt es una plataforma de descubrimiento musical, hecha por amantes de la música para amantes de la música.</h2>
-<p style="margin:32px 0 0;font-size:20px;line-height:1.5;color:#ffffff;max-width:680px">Una señal sin algoritmos. Con base en Buenos Aires y Viedma.</p>
-</section>
+<section id="proponer"><div class="wrap">
+<h2>Proponer un set</h2>
+<p class="vacio">¿Querés pasar música en TXT? Contanos quién sos y qué toca tu set.</p>
+<form data-form="set">
+<label for="s-nombre">Nombre o alias</label>
+<input id="s-nombre" name="nombre" required>
+<label for="s-mail">Email</label>
+<input id="s-mail" name="email" type="email" required>
+<label for="s-link">Enlace a una muestra (SoundCloud, Mixcloud, Drive)</label>
+<input id="s-link" name="enlace" type="url">
+<label for="s-msg">Sobre el set</label>
+<textarea id="s-msg" name="mensaje" rows="4"></textarea>
+<button class="btn" type="submit">Enviar propuesta</button>
+<p class="aviso" role="status"></p>
+</form>
+</div></section>
+</main>
 
-<section id="apoyar" style="padding:56px 48px;border-top:1px solid rgba(255,255,255,.3);display:flex;gap:48px;flex-wrap:wrap">
-<div style="flex:1 1 360px"><div style="font-family:'Space Mono',monospace;font-size:13px;letter-spacing:2px;color:#00FF09;margin-bottom:14px">APOYAR</div><p style="margin:0 0 20px;font-size:20px;line-height:1.4">Radio independiente sostenida por quienes la escuchan.</p><a href="#apoyar" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:#00FF09;color:#000DFF;font-weight:700;box-sizing:border-box">Apoyar en Cafecito</a></div>
-<div style="flex:1 1 360px"><div style="font-family:'Space Mono',monospace;font-size:13px;letter-spacing:2px;color:#00FF09;margin-bottom:14px">PROPONER UN SET</div><p style="margin:0 0 20px;font-size:20px;line-height:1.4">¿Querés pasar música en Txt? Contanos tu propuesta.</p><a href="#apoyar" style="display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid #ffffff;box-sizing:border-box">Enviar propuesta</a></div>
-</section>
+<footer><div class="wrap">
+<span>© 2026 TXT RADIO · Buenos Aires / Viedma</span>
+<div><a id="link-instagram" href="#">Instagram</a><a href="https://www.youtube.com/@txtradio" rel="noopener">YouTube</a><a href="https://www.instagram.com/p_o_t_z_e" rel="noopener">Potze</a><a href="#proponer">Contacto</a></div>
+</div></footer>
 
-<footer id="videos" style="padding:40px 48px;border-top:1px solid rgba(255,255,255,.3);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:#dfe1ff">
-<div style="font-family:'Space Mono',monospace">© 2026 Txt Radio · Buenos Aires / Viedma</div>
-<div style="display:flex;gap:24px"><a href="#videos">Instagram</a><a href="#videos">YouTube</a><a href="#videos">Potze</a><a href="#videos">Contacto</a></div>
-</footer>
+<div id="player" role="region" aria-label="Reproductor">
+<div class="wrap">
+<button id="play" aria-label="Reproducir"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path id="ico" d="M7 4l13 8-13 8z"/></svg></button>
+<div class="ahora"><b id="p-show">Señal continua</b><span id="p-next">A continuación: Selección TXT, 18:00</span></div>
+<input id="vol" type="range" min="0" max="1" step="0.05" value="0.9" aria-label="Volumen">
 </div>
+</div>
+<audio id="audio" preload="none"></audio>
 
+<script type="module" src="js/main.js"></script>
 </body>
 </html>

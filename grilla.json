@@ -1,0 +1,9 @@
+{
+  "programas": [
+    { "hora": 0,  "nombre": "Señal continua",    "detalle": "Programación automática", "descripcion": "Radio online 24 horas. Electrónica y descubrimiento musical, sin algoritmos." },
+    { "hora": 18, "nombre": "Selección TXT",     "detalle": "Curaduría", "descripcion": "Curaduría del equipo." },
+    { "hora": 20, "nombre": "Floppy Disc",       "detalle": "En vivo", "descripcion": "Techno y house, en vivo." },
+    { "hora": 22, "nombre": "Archivos Perdidos", "detalle": "Solo domingos", "descripcion": "Grabaciones raras y sesiones inéditas.", "dias": ["Sun"] },
+    { "hora": 22, "nombre": "Señal continua",    "detalle": "Programación automática", "descripcion": "Radio online 24 horas. Electrónica y descubrimiento musical, sin algoritmos.", "dias": ["Mon","Tue","Wed","Thu","Fri","Sat"] }
+  ]
+}

@@ -1,0 +1,10 @@
+#player{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#000;border-top:1px solid var(--verde);padding-bottom:env(safe-area-inset-bottom,0)}
+#player .wrap{display:flex;align-items:center;gap:20px;min-height:76px;padding-top:10px;padding-bottom:10px}
+#play{width:56px;height:56px;border-radius:50%;border:0;background:var(--verde);cursor:pointer;display:grid;place-items:center;flex:none}
+#play:hover{background:var(--blanco)}
+#play svg{fill:var(--negro)}
+.ahora{flex:1;min-width:0}
+.ahora b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ahora span{display:block;font-size:14px;color:var(--lavanda);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vol{width:110px;min-height:0;padding:0;accent-color:var(--verde)}
+@media(max-width:640px){#vol{display:none}}
